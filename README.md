@@ -6,7 +6,7 @@ I enjoy turning real-world problems into reliable web and mobile applications wi
 
 My work spans full-stack development, system design, and performance-focused engineering. I care deeply about code quality, maintainability, and building systems that last.
 
-📧 **Contact:** godwinkiwovele@gmail.com  
+📧 **Contact:** godwin@mgodinitech.com  
 
 ---
 
@@ -26,15 +26,6 @@ My work spans full-stack development, system design, and performance-focused eng
 **Databases:** PostgreSQL, MySQL, MongoDB, Redis  
 **Cloud & DevOps:** Google Cloud, DigitalOcean, Docker, Nginx, Cloudflare  
 **Tools:** GitHub, Prisma, Firebase, Vercel, Netlify, Figma  
-
----
-
-## GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Godwinki&show_icons=true&theme=dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Godwinki&layout=compact&theme=dark&hide_border=true)
-
----
 
 ## Connect With Me
 - **X (Twitter):** https://x.com/godwin_mgodini  
