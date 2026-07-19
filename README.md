@@ -21,11 +21,12 @@ My work spans full-stack development, system design, and performance-focused eng
 
 ## Tech I Work With
 **Frontend:** React, Next.js, TypeScript  
-**Backend:** Node.js, NestJS, Laravel, Django  
+**Backend:** Node.js, NestJS, Spring boot  
 **Mobile:** Flutter, React Native  
 **Databases:** PostgreSQL, MySQL, MongoDB, Redis  
 **Cloud & DevOps:** Google Cloud, DigitalOcean, Docker, Nginx, Cloudflare  
-**Tools:** GitHub, Prisma, Firebase, Vercel, Netlify, Figma  
+**Tools:** GitHub, Prisma, Firebase
+
 
 ## Connect With Me
 - **X (Twitter):** https://x.com/godwin_mgodini  
